@@ -1,0 +1,392 @@
+[
+    {
+        "instruction": "Sanatla ilgili soru üret",
+        "input": "Leonardo Da Vinci'ye ait \"Son Akşam Yemeği\" tablosunun İsa'ya göre en sağında kalan Adreas, Yakup, ve Bartalmay'içeren bir kesit verilmiştir.",
+        "output": "Yukarıda gördüğünüz bu eser hangi sanat eserinin parçasıdır ?\\n\\nSon akşam yemeği"
+    },
+    {
+        "instruction": "Sanatla ilgili soru üret",
+        "input": NaN,
+        "output": "Leonardo Da Vinci’ye ait “Vitruvian Adam” a ilham olan kişininin mesleği nedir ?\\n\\nMimar"
+    },
+    {
+        "instruction": "Coğrafyayla ilgili soru üret",
+        "input": NaN,
+        "output": "Dünyanın en büyük teleskoplarının ve gözlemevlerinin Atacama çölümde bulunma nedeni nedir\\n\\nSamanyolu galaksisini çıplak gözle en net görebileceğin yerlerden biri olmasıdır"
+    },
+    {
+        "instruction": "Edebiyat ve gezi kültürü üzerine merak uyandırıcı bir soru üret.",
+        "input": NaN,
+        "output": "Rus yazar Puşkin’in Erzurum Yolculuğu eserinde, Rusya'dakilerden çok daha kaliteli ve etkileyici bulduğunu belirttiği, Erzurum çarşılarında kokusunu takip ettiği içecek hangisidir?\\n\\nKahve"
+    },
+    {
+        "instruction": "Sanatla ilgili soru üret",
+        "input": NaN,
+        "output": "Van Gogh, Arles'daki tarlalarda çalışırken şövalesini yere sabitlemek zorunda bırakan rüzgarın adı nedir ?\\n\\nMistral"
+    },
+    {
+        "instruction": "Felsefe tarihiyle ilgili soru üret",
+        "input": NaN,
+        "output": "Diyojen o meşhur \"Gölge etme, başka ihsan istemem.\" cümlesini kime hitaben söylemiştir.\\n\\nBüyük İskender"
+    },
+    {
+        "instruction": "Tarihle ilgili merak uyandırıcı soru üret",
+        "input": NaN,
+        "output": "II. Dünya Savaşı sırasında Adolf Hitler'in, Sovyetler Birliği'ni işgal planını adı nedir?\\n\\nBarbarossa planı"
+    },
+    {
+        "instruction": "Sinemayla ilgili ",
+        "input": NaN,
+        "output": "\"Bu ödülü, tutkuyla sevdiğim, yalnız ve güzel ülkeme adıyorum.\" cümlesi hangi ünlü yönetmenimize aittir?\\n\\nNuri Bilge Ceylan"
+    },
+    {
+        "instruction": "Spor ve zeka oyunlarıyla ilgili soru üret",
+        "input": "1985 yılında Anatoli Karpov ile Gari Kasparov arasındaki satranç karşılaşmasından bir görsel içermektedir",
+        "output": "Aşağıdaki fotoğrafta gördüğünüz iki ezeli rakip kimdir ?\\n\\nAnatoli Karpov ve Gari Kaparov"
+    },
+    {
+        "instruction": "Sanatçıların ilginç tarafıyla ilgili soru üret",
+        "input": NaN,
+        "output": "Ünlü sürrealist ressam Salvador Dali’nin, evcil hayvan olarak beslediği ve Paris sokaklarında altın tasmasıyla gezdirdiği egzotik hayvan hangisidir?\\n\\nKarıncayiyen"
+    },
+    {
+        "instruction": "Müzik, opera ve sanatla ilgili soru üret",
+        "input": NaN,
+        "output": "Ünlü besteci Ludwig van Beethoven, en görkemli eseri kabul edilen 9. Senfoni’yi bestelediği sırada fiziksel olarak hangi zorlukla mücadele ediyordu?\\n\\nişitme kaybı (sağırlık)"
+    },
+    {
+        "instruction": "Sanatçılarla ilgili soru üret",
+        "input": NaN,
+        "output": "Frida Kahlo’nun Meksika’da doğduğu, yaşadığı ve hayatını kaybettiği, bugün müze olarak kullanılan ikonik evin adı nedir?La Casa Azul (Mavi Ev)"
+    },
+    {
+        "instruction": "Doğa, Coğrafya'yla ilgili soru üret",
+        "input": "Görselde Atacama çölünün Mars'a benzeyen bölümü yer almaktadır",
+        "output": "Burası mars değilse neresidir \\n\\nAtacama"
+    },
+    {
+        "instruction": "Mimarlıkla ilgili soru üret",
+        "input": NaN,
+        "output": "Guy de Maupassant’ın Paris’te yemek yemeği en sevdiği yer neden Eyfel kulesindeki restorandı ?\\n\\nkuleyi görmediği tek yer olduğu için"
+    },
+    {
+        "instruction": "Sanat tarihiyle ilgili soru üret",
+        "input": NaN,
+        "output": "Gustav Klimt, eski tiyatro binasının yıkımından önce yaptığı tablodan (Eski Burgtheater Seyirci Salonu) daha sonra nasıl ek kazanç sağlamıştır?\\n\\nTabloda yer alan önemli kişilerin, o anın anısına kendileri için tablonun kopyalarını (replikalarını) sipariş etmesiyle."
+    },
+    {
+        "instruction": "Coğrafyayla ilgili soru üret",
+        "input": NaN,
+        "output": "Bir ülkenin büyükelçiliklerinden biri kendi toprakları üzerinde bulunmaktadır. Bu hangi ülkedir ve hangi elçiliktir?\\n\\nİtalya'nın Vatikan Büyükelçiliği"
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "19.yüzyıl başında arkeolog Christian Thomsen, Danimarka Ulusal Müzesi için eserleri hangi üç gruba ayırmıştır?\\n\\nTaş, Bronz ve Demi"
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "İsveçli bir bilim insanı, 1950'lerin başında annesinin bu cihazı ilk kez gördüğü günü hatırlar. Annesi bunun bir \"büyü\" olduğunu ve artık kendisine kitap okumak için daha fazla vakti kalacağını söylemiştir. Bu cihaz nedir?\\n\\nÇamaşır makinesi"
+    },
+    {
+        "instruction": "Dil bilimiyle ilgili soru üret",
+        "input": NaN,
+        "output": "Kazakça \"Kol-shatyr\" (el-çadır) ne anlama gelir?\\n\\nŞemsiye"
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Bremen'deki belediye parlamentosunun önünde sıra dışı bir rögar kapağı (manhole cover) vardır. İçine madeni para atıldığında dört farklı sesten biri duyulur. Bu sesler nelerdir ve neden oradadır?\\n\\nEşek, köpek, kedi ve horoz sesleri"
+    },
+    {
+        "instruction": "Bilimle ilgili soru üret",
+        "input": NaN,
+        "output": "Meksikalı bilim insanları Van Gogh'un bir tablosunda Dünya atmosferindeki türbülanslı hava akımlarına çok benzeyen bir şeyler görmüşlerdir. Avustralyalı bilim insanları ise bunun galaksilerdeki süpersonik türbülans olduğunu söylemiştir. Bahsi geçen tablo hangisidir?\\n\\nYıldızlı Gece"
+    },
+    {
+        "instruction": "Atasözler ve deyimlerle ilgili soru üret",
+        "input": NaN,
+        "output": "Bir Çin atasözünü tamamlayın: \"Birini sizi beklemesi için zorladığınızda, ona tüm ................... hatırlaması için zaman verirsiniz.\"\\n\\n\"Kusurlarınızı"
+    },
+    {
+        "instruction": "Bilimle ilgili soru üret",
+        "input": NaN,
+        "output": "Avusturya itfaiyesinin envanterine yeni giren, yaklaşık 7 metreye 2,5 metre boyutlarındaki su geçirmez çelik konteynerler neyi söndürmek için kullanılır?\\n\\nElektrikli otomobilleri. Bataryaların yeniden alev almasını önlemek için aracın tamamen su dolu bu konteynerin içine batırılması gerekir."
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Japon aile temalı bir zeka oyununda, üzerinde kırmızı karakter olan büyük kareyi çıkışa ulaştırmanız gerekir. Bu kareyi koruyan diğer parçalar aile üyeleridir. Peki, çıkışa ulaştırılması gereken bu büyük kare nedir?\\n\\nKız ev"
+    },
+    {
+        "instruction": "Özdeyişler ve genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Coco Chanel'e göre; \"Kadın evlenene kadar bunun için endişelenir, erkek ise evlenene kadar bunun için endişelenmez.\" Bahsedilen nedir?\\n\\nGelecek"
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "1968 yılında Londra'dan başlayan ve \"Moskvich\" otomobillerinin ön kısmına ilk kez \"kanguru koruyucu\" (kanguryatnik) takıldığı ralli nerede sona ermiştir?\\n\\nAvustralya (Sidney)"
+    },
+    {
+        "instruction": "Tarihle ilgili merak uyandırıcı soru üret",
+        "input": NaN,
+        "output": "Roma zaman tanrısı Yanus'un sağ elinin üç parmağında üç adet \"C\" harfi (Roma rakamıyla 100) bulunurdu. Peki, sol elinin üç parmağında ne yazıyordu?\\n\\nSol elinde L (50), X (10) ve V (5) harfleri vardı. Sağdaki 300 ile soldaki 65 birleşince bir yıldaki gün sayısı olan 365'i simgeliyordu"
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Bir tarafında Rus çift başlı kartalı, diğer tarafında ise Japon imparatorluk simgesi olan 16 yapraklı krizantem bulunan astronomik sınır sütunu nerede ve neden dikilmiştir?\\n\\nSahalin Adası'nda. 1905 Rus-Japon Savaşı sonrası adayı ikiye bölen sınır hattına dikilmiştir."
+    },
+    {
+        "instruction": "Sanat tarihiyle ilgili soru üret",
+        "input": NaN,
+        "output": "Ressam Nikolay Ge, öğrencilerine şöyle der: \"Ormanda yürüdüğünüzü ve bir şimşeğin çaktığını hayal edin. O anda gördüğünüz her şeyi çizin.\" Bu, ressamın hangi akıma olan ilgisini gösterir?\\n\\nİzlenimcilik (Empresyonizm)"
+    },
+    {
+        "instruction": "Felsefe tarihiyle ilgili soru üret",
+        "input": NaN,
+        "output": "Geleneksel Japon \"No\" tiyatrosunda tüm oyuncular günahkar insanlar olarak kabul edilir. Peki, bu tiyatroda imparator rolünü sadece kimler oynayabilir?\\n\\nSadece çocuklar"
+    },
+    {
+        "instruction": "Felsefe tarihiyle ilgili soru üret",
+        "input": NaN,
+        "output": "Bir efsaneye göre; Bodhidharma 9 yıl boyunca bir duvara bakarak meditasyon yaptı. Bir an gözlerinin kapandığını ve uyuyakaldığını fark edince, bir daha uyumamak için göz kapaklarını kesip yere attı. göz kapaklarından filizlenen bitki nedir?\\n\\nÇay"
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Kelimeler olmadan içten bir sohbet ve aynı zamanda hummalı bir faaliyet; antik Doğu ve aynı zamanda modern Avrupa; kesin bilim ve aynı zamanda şiir; zafer ve trajedi; sonunda yaşam ve ölüm.\" Bu betimleme neyi anlatmaktadır ?\\n\\nSatranç."
+    },
+    {
+        "instruction": "Felsefe tarihiyle ilgili soru üret",
+        "input": NaN,
+        "output": "Bernard Shaw şöyle demiştir: \"Gökyüzünde kuşlar gibi uçmayı, suyun altında balıklar gibi yüzmeyi çoktan öğrendik. Geriye sadece bir şeyi öğrenmek kaldı.\" İnsanoğluna öğrenmesi gereken ne kalmıştır?\\n\\nYeryüzünde insan gibi yaşamayı öğrenmek"
+    },
+    {
+        "instruction": "Felsefe tarihiyle ilgili soru üret",
+        "input": NaN,
+        "output": "Yezidi geleneklerine göre damat, gelinin kafasına elma ile vurur. Gelin neden böyle bir muameleye maruz kalır, asıl suçlu kimdir?\\n\\nHavva (Havva'nın cennette yasak elmayı yediği inancından dolayı, gelinin şahsında tüm kadınların cezalandırılması sembolize edilir)"
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Ksenofon bir gün bahçede dolaşırken şöyle demiştir: \"Ne kadar şanslı yaşıyorlar, çünkü dilsiz eşleri var.\" Ksenofon burada kimlerden bahsetmektedir?\\n\\nAğustos Böcekleri (Cırcır böceklerinin sadece erkekleri ses çıkarır, dişileri sessizdir)"
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "1854 yılında İngiltere İçişleri Bakanlığı bünyesinde kurulan ve 11 yıl boyunca \"sözlerini tutamadıkları\" için sürekli alay konusu olan, sonunda başkanının intihar etmesine yol açan bu departman ne iş yapıyordu?\\n\\nMeteoroloji / Hava Tahmin"
+    },
+    {
+        "instruction": "Tarihle ilgili merak uyandırıcı soru üret",
+        "input": NaN,
+        "output": "1553 yılında Londra'da kurulan hangi kurumun armasında \"Benim sözüm, benim yükümlülüğümdür\" yazar?\\n\\nLondra Borsası (London Stock Exchange"
+    },
+    {
+        "instruction": "Tarihle ilgili merak uyandırıcı soru üret",
+        "input": NaN,
+        "output": "Hammurabi kütüphanesinde tabletleri kopyalayan yazıcılar; bir tableti kırdıklarında kırbaçlanır, yazım hatası yaptıklarında sağ elleri kesilirdi. Peki, hangi suç için kütüphane duvarına canlı canlı gömülürlerdi?\\n\\nBaşkasının eserine kendi adını yazmak"
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Salvador Dalí, Pablo Picasso ve Romain Rolland'ın otoportreleri gösteriliyor. Bu üç dahi ile Fedor Dvinyatin arasındaki ortak özellik nedir?\\n\\nHepsinin eşlerinin Rus olması (Dalí'nin eşi Gala/Elena Diakonova, Picasso'nun eşi Olga Khokhlova, Rolland'ın eşi Maria Kudashova ve Dvinyatin'in eşi Tatyana)."
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "M.Ö. 4. yüzyılda Büyük İskender'in ordusu çölü geçip bir nehre ulaşır. Askerlerin çoğu sudan içtikten sonra ölürken, komutanları ve İskender'i kurtaran ne olmuştur? \\n\\nGümüş (Gümüş kaplar suyu dezenfekte ettiği için komutanlar gümüş kaplardan su içmiş ve hayatta kalmışlardır)"
+    },
+    {
+        "instruction": "Tarihle ilgili merak uyandırıcı soru üret",
+        "input": NaN,
+        "output": "Ünlü bir cerrah olan Nikolay Pirogov, Kırım Savaşı sırasında yaralıları muayene ederken bazen onlara hiç dokunmadan, sadece yanlarından geçerek durumlarını anlardı. Pirogov bunu nasıl başarıyordu?\\n\\nKoklayarak. Pirogov, yaralardaki kangren veya enfeksiyonun yayılma derecesini karakteristik kokulardan ayırt edebiliyordu."
+    },
+    {
+        "instruction": "Tarihle ilgili merak uyandırıcı soru üret",
+        "input": NaN,
+        "output": "18.yüzyılda Fransa'da modaya uygun giyinen asilzadelerin kıyafetlerinde \"sahte cepler\" bulunurdu. Bu ceplerin hiçbir işlevi olmamasına rağmen neden dikilirlerdi?\\n\\nSimetriyi sağlamak için. Eğer bir tarafta gerçek bir cep varsa, kıyafetin estetik dengesi bozulmasın diye diğer tarafa sahte bir cep eklenirdi."
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "19.yüzyılda Rusya'da posta arabası sürücüleri (yamshchik), gece yolculuklarında atların boynuna neden büyük çanlar (valday çanları) takarlardı?\\n\\nSadece haber vermek için değil, aynı zamanda kurtları korkutup uzaklaştırmak içi"
+    },
+    {
+        "instruction": "Özdeyişler ve genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Sokrates'e göre; \"Konuş ki, seni ...................\" Boşluğu tamamlayın.\\n\\nGörebileyim. (\"Konuş ki seni görebileyim.\")"
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Ünlü yazar Honoré de Balzac, hangi işaretin \"her türlü bilimin anahtarı\" olduğunu söylemiştir?\\n\\nSoru işareti (?)."
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Dişlerini kaybeden Kont Grigory Aleksandroviç, etin ince doğranıp soğanla kavrulmasını ve özel bir sosla pişirilmesini istemiştir. Bu kontun soyadı nedir ve yemek günümüzde ne adla bilinir?\\n\\nStroganoff (Beef Stroganoff yemeği"
+    },
+    {
+        "instruction": "Görsel sanatla ilgili soru üret",
+        "input": NaN,
+        "output": "Edmond Rostand'ın \"Cyrano de Bergerac\" adlı eserindeki ünlü diyalogda bir nesneden bahsedilir. Bu diyalog bir \"düello\" ile biter. Bahsedilen nesne nedir?\\n\\nCyrano'nun burnu."
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Bir İngiliz şehri (Oxford) ve İstanbul yakınlarındaki bir boğazın (Bosfor/İstanbul Boğazı) isimlerinin Yunanca ve İngilizce anlamları arasındaki ortaklık nedir?\\n\\nHer iki isim de \"Öküz Geçidi\" (Ox-ford / Bos-phoros) anlamına gelir."
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "1906 yılında Kakuzō Okakura, \"Etiket (görgü kuralları) eğitimi bir yelpazeyi nasıl tutacağınızı öğrenmekle başlar, sonra misafir ağırlamayı öğrenirsiniz...\" der. Peki, bu eğitim ne ile son bulur?\\n\\nHarakiri / Ritüel intihar (Japon görgü kurallarında onurlu bir ölümün nasıl gerçekleştirileceği eğitimin son aşamasıdır)"
+    },
+    {
+        "instruction": "Tarihle ilgili merak uyandırıcı soru üret",
+        "input": NaN,
+        "output": "1982'de ses kaydı için CD, 1996'da video için DVD üretildi. İkisi de aynı boyutta olmasına rağmen neden DVD kutuları daha büyüktür ve bunda hangi giysi parçasının suçu vardır?\\n\\nCep (Pocket). CD kutuları cebe sığacak şekilde tasarlanmıştı ancak DVD'ler daha pahalı olduğu için hırsızlığı önlemek amacıyla kutuları cebe sığmayacak şekilde büyük yapılmıştır."
+    },
+    {
+        "instruction": "Özdeyişler ve genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Antik Yunan filozofu Epiktetos şöyle demiştir: \"Doğa insana iki kulak ve bir ağız vermiştir.\" Epiktetos'a göre bunun amacı nedir?\\n\\nKonuştuğumuzdan iki kat daha fazla dinlememiz gerektiğini hatırlatmak için"
+    },
+    {
+        "instruction": "Edebiyat üzerine merak uyandırıcı bir soru üret.",
+        "input": NaN,
+        "output": "Rus edebiyatının klasik yazarlarından biri, bir eserinde \"Gözyaşları olmadan gülümseyen, kederi olmayan bir hüzün\" ifadesini kullanmıştır. Bu yazar kimdir?\\n\\nAnton Çehov"
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Japon samurayları savaşa gitmeden önce saçlarını tıraş ederken tepelerinde küçük bir tutam saç bırakırlardı. Bu saç tutamının pratik bir faydası vardı. Neydi bu fayda?\\n\\nMiğferin kafada daha sabit durmasını sağlamak. Saç tutamı, miğferin içindeki boşluğu doldurarak savaş sırasında kaymasını engelliyordu."
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Antik Roma'da zenginlerin evlerinde \"nomenclator\" adı verilen özel köleler bulunurdu. Bu kölelerin tek bir görevi vardı. Neydi bu görev?\\n\\nEve gelen misafirlerin isimlerini hatırlamak ve efendisinin kulağına fısıldamak"
+    },
+    {
+        "instruction": "Özdeyişler ve genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Bir bilgeye sorarlar: \"Bir insan ne zaman yaşlanır?\" Bilge şöyle cevap verir: \"Pişmanlıkları, ................... geçtiği zaman.\" Boşluğu tamamlayın.\\n\\nHayallerinin (Pişmanlıkları, hayallerinin önüne geçtiği zaman"
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Sherlock Holmes, Dr. Watson'a şöyle der: \"Küçük ayrıntılar her zaman en önemlisidir.\" Holmes'un bir cinayeti çözerken dikkat ettiği en önemli ipucu, \"geceleyin havlamayan köpek\" olmuştur. Köpeğin havlamaması neyi kanıtlar?\\n\\nKatilin yabancı olmadığını, köpeğin tanıdığı birisi olduğunu."
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "İngiliz şair Lord Byron, üniversite yıllarında odasında köpek beslemek istemiş ancak okul yönetimi buna yasak olduğu için izin vermemiştir. Byron bunun üzerine okula hangi hayvanı getirmiş ve beslemiştir?\\n\\nAyı. (Okul kurallarında \"ayı beslemek yasaktır\" diye bir madde olmadığı için yönetimi bu şekilde protesto etmiştir"
+    },
+    {
+        "instruction": "Görsel sanatla ilgili soru üret",
+        "input": NaN,
+        "output": "Japon Kabuki tiyatrosunda başrol oyuncusu, performans bittikten sonra makyajının bir kumaş üzerine baskısını çıkarır. Japonların \"Ashiguma\" dediği bu nesne nedir?\\n\\nBu bir tür imzalı hatıra/otograftır. Oyuncular yüzlerindeki ağır makyajın izini kumaşa çıkarıp hayranlarına hediye ederler."
+    },
+    {
+        "instruction": "Sanat tarihiyle ilgili soru üret",
+        "input": NaN,
+        "output": "Norman Rockwell \"Dedikodunun Yolculuğu\" (The Gossips) adlı tablosunu bitirmek için 20 yıl beklemiştir. Tablonun sonundaki sahnede ne olur ve hikaye nasıl biter?\\n\\nDedikodu, en sonunda onu ilk başlatan kişiye geri döner. (Tablo dedikodunun bir zincir gibi halka halka yayılıp başladığı noktaya dönüşünü tasvir eder)"
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Valencia'da bulunan ve ziyaretçilerin üzerinde tırmanabildiği 70 metrelik devasa heykel hangi edebi kahramanı temsil eder ve ziyaretçilere kendilerini ne gibi hissettirir?\\n\\nGulliver heykeli; ziyaretçiler kendilerini cüce (Lilliput) gibi hissederler"
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Robert Louis Stevenson'ın bir karakterinin \"insan mantığına duyulan küçümsemenin en iyi yolu\" olarak gördüğü bir nesne nedir?\\n\\nMadeni para (Yazı-tura atmak için). Karar verirken mantık yürütmek yerine şansa güvenmeyi temsil eder"
+    },
+    {
+        "instruction": "Özdeyişler ve genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Leonardo da Vinci'nin bir bilmecesi şöyledir: \"Kızgın sokaklara, yüksek dağ zirvelerinden koparılmış karı getirecek ve yaz sıcağında meydanları onunla kaplayacak.\" Bu bilmecenin cevabı nedir?\\n\\nÇeşme / Fıskiye (Fountain"
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Yakutistan'da uzun bir yolculuğa çıkan gazeteci Mikhail Ksenzhik şöyle yazmıştır: \"Onu o kadar çok özledim ki... Yaklaşık 50 gündür görmüyordum ve onu aniden görünce sevinçten zıpladım.\" Bu kavuşma ne sayesinde gerçekleşmiştir?\\n\\nGüneş'in doğması sayesinde. Gazeteci 50 gün süren \"Kutup Gecesi\" boyunca kendi gölgesini görememiş, güneşin doğuşuyla birlikte gölgesine kavuşmuştur"
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "İngilizler her yıl Noel arifesinde bahis dükkanlarına giderek hangi doğa olayının gerçekleşip gerçekleşmeyeceği üzerine bahis oynarlar?\\n\\nNoel günü kar yağıp yağmayacağı (Beyaz Noel)"
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "1898 yılında Danimarkalı bir mucit, \"evlenme tuzağı\" veya \"damat tuzağı\" olarak adlandırılan bir icat için patent almıştır. Bu nedir?\\n\\nİki kişilik bisiklet (Tandem bisiklet). Beraber binen kişilerin yakınlaşmasına sebep olduğu için bu isim verilmiştir."
+    },
+    {
+        "instruction": "Coğrafya'yla ilgili soru üret",
+        "input": NaN,
+        "output": "Vasari koridoru hangi iki sarayı birleştirmektedir ?\\n\\nVecchio ve Pitti"
+    },
+    {
+        "instruction": "coğrafya'yla ilgili soru üret",
+        "input": NaN,
+        "output": "İtalya’ya turist olarak ziyaret eden biri, Davut heykelini görmek için nereyi zitaret etmesi gerekir ?\\n\\nAccademia galerisi"
+    },
+    {
+        "instruction": "Edebiyat üzerine merak uyandırıcı bir soru üret.",
+        "input": NaN,
+        "output": "Yaş otuz beş! yolun yarısı eder. Dante gibi ortasındayız ömrün…"
+    },
+    {
+        "instruction": "Edebiyat üzerine merak uyandırıcı bir soru üret.",
+        "input": NaN,
+        "output": "diyen Cahit Sıtkı Tarancı kaç yaşında vefat etmiştir ?\\n\\n46"
+    },
+    {
+        "instruction": "Coğrafya'yla ilgili soru üret",
+        "input": NaN,
+        "output": "Madımak,Pazzik mücveri yiyip Eşek Hoşafı içiyorsanız büyük olasılıkla hangi ildesinizdir ?\\n\\nYozgat"
+    },
+    {
+        "instruction": "Bilim ile ilgili soru üret",
+        "input": NaN,
+        "output": "2018 yılında \"Genetiği Değiştirilmiş Bebekler” skandalına neden olan teknoloji nedir ?\\n\\nCRISPR"
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Moral bozukluğu yaşayan birisine Treviso’da hangi tatlı yemesi tavsiye edilir ?\\n\\nTiramisu ( “beni yukarı çek\" veya mecazen \"beni canlandır / neşelendir\" anlamına gelmektedir)"
+    },
+    {
+        "instruction": "Edebiyat üzerine merak uyandırıcı bir soru üret.",
+        "input": NaN,
+        "output": "Pamuk Prenses ve Yedi Cüceler, Külkedisi (Cinderella), Hansel ve Gretel gibi masalların orijinal hali hangi yazar veya yazarlara aittir ?\\n\\nGrimm kardeşler"
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "İsveç'teki Östersund şehri, Storsjön Gölü'nün kıyısında yer alır. 1986 yılında Östersund'da koruma altına alınması için özel bir yasa çıkarılan bu \"varlığın\" dünyadaki en meşhur akrabası (benzeri) kimdir?\\n\\nLoch Ness Canavarı. (Storsjö Canavarı'nı korumak için yasa çıkarılmıştı.)"
+    },
+    {
+        "instruction": "Sanat tarihiyle ilgili soru üret",
+        "input": NaN,
+        "output": "Küçükken geçirdiği çocuk felci nedeniyle bacaklarından biri ince kaldığı için ona İspanyolca \"pata de palo\" (tahta bacak) lakabı takılmıştı. Bu ünlü kadın kimdir?\\n\\nFrida Kahlo."
+    },
+    {
+        "instruction": "Tarihle ilgili merak uyandırıcı soru üret",
+        "input": NaN,
+        "output": "Birinci ve İkinci Dünya Savaşları'ndan sonra (1926 ve 1948) savaşın başlatıcısı olan Almanya, tıpkı antik çağda Sparta'nın cezalandırıldığı gibi cezalandırılmıştır. Bu ceza nedir?\\n\\nOlimpiyat Oyunları'na katılmaktan men edilmek."
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Afrika'daki Svahili halkının bir efsanesine göre, \"İlk insan yeryüzüne gökyüzünden inmiştir.\" Peki, insanın yere inmesine hangi hayvan yardım etmiştir?\\n\\nZürafa."
+    },
+    {
+        "instruction": "Genel Kültürle ilgili soru üret",
+        "input": NaN,
+        "output": "Birçok Japon otelinde bornoz yerine daha resmi görünen pijama takımları verilir. Bunun amacı, misafirin ŞU OLAY sırasında dışarı çıktığında kendini mahcup hissetmemesini sağlamaktır. Bu olay nedir?\\n\\nDeprem."
+    }
+]
